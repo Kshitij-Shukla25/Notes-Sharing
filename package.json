@@ -12,5 +12,8 @@
   },
   "devDependencies": {
     "concurrently": "^7.6.0"
-  }
+  },
+  "scripts": {
+  "build": "cd client && npm install && npm run build"
+}
 }
